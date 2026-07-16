@@ -1,0 +1,43 @@
+complete this code , 
+
+```html
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+</head>
+<body style="height: 100vh; background-color: rgb(241, 225, 131);  display: flex; justify-content: center; align-items: center
+">
+<div style="height: 50vh; background-color: black; width: 50vw;  color: blanchedalmond; ">
+    <div class = "result-display" style="height: 10vh; background-color:rgb(199, 200, 195); color: blanchedalmond;">Result Display</div>
+    <div style="color: white;">
+        <button style="height: 50px; width: 50px;" onclick='handleClick(1)'>1</button>
+        <button style="height: 50px; width: 50px;" onclick='handleClick(2)'>2</button>
+        <button style="height: 50px; width: 50px;" onclick='handleClick(3)'>3</button>
+        <button style="height: 50px; width: 50px;" onclick='handleClick(4)'>4</button>
+        <button style="height: 50px; width: 50px;" onclick='handleClick(5)'>5</button>
+        <button style="height: 50px; width: 50px;" onclick='handleClick(6)'>6</button>
+        <button style="height: 50px; width: 50px;" onclick='handleClick(7)'>7</button>
+        <button style="height: 50px; width: 50px;" onclick='handleClick(8)'>8</button>
+        <button style="height: 50px; width: 50px;" onclick='handleClick(9)'>9</button>
+        <button style="height: 50px; width: 50px;" onclick='handleClick(0)'>0</button>
+        <button style="height: 50px; width: 50px;" onclick='handleClick("+")'>+</button>
+        <button style="height: 50px; width: 50px;" onclick='handleClick("-")'>-</button>
+        <button style="height: 50px; width: 50px;" onclick='handleClick("*")'>*</button>
+        <button style="height: 50px; width: 50px;" onclick='handleClick("/")'>/</button>
+        <button style="height: 50px; width: 50px;" onclick='handleClick("=")'>=</button>
+        <button style="height: 50px; width: 50px;" onclick='handleClick("Clear")'> Clear </button>
+    
+    </div>
+</div>
+    
+</body>
+<script>
+    function handleClick(a){
+        document.querySelector(".result-display").innerHTML += a;
+    }
+</script>
+</html>
+```

@@ -1,0 +1,69 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Calculator</title>
+</head>
+<body style="height: 100vh; margin: 0; background: linear-gradient(135deg, #ffd6e8, #c9b6f7); display: flex; justify-content: center; align-items: center; font-family: 'Comic Sans MS', 'Segoe UI', sans-serif;">
+
+<div style="height: 55vh; background-color: #fff0f5; width: 50vw; color: #6b4a7a; border-radius: 25px; box-shadow: 0 10px 30px rgba(0,0,0,0.2); padding: 15px; box-sizing: border-box;">
+
+    <div class="result-display" style="height: 10vh; background-color: #ffffff; color: #a855c9; font-size: 28px; font-weight: bold; display: flex; align-items: center; justify-content: flex-end; padding: 0 15px; box-sizing: border-box; border-radius: 15px; margin-bottom: 12px; box-shadow: inset 0 2px 5px rgba(0,0,0,0.1);">0</div>
+
+    <div style="color: white; display: flex; flex-wrap: wrap; gap: 8px; justify-content: center;">
+        <button style="height: 55px; width: 55px; border: none; border-radius: 15px; background: linear-gradient(145deg, #ffb3d9, #ff8fc4); color: white; font-size: 18px; font-weight: bold; cursor: pointer; box-shadow: 0 4px 0 #d966a8; transition: transform 0.1s;" onmousedown="this.style.transform='translateY(3px)'" onmouseup="this.style.transform='translateY(0)'" onclick='handleClick(1)'>1</button>
+        <button style="height: 55px; width: 55px; border: none; border-radius: 15px; background: linear-gradient(145deg, #ffb3d9, #ff8fc4); color: white; font-size: 18px; font-weight: bold; cursor: pointer; box-shadow: 0 4px 0 #d966a8; transition: transform 0.1s;" onmousedown="this.style.transform='translateY(3px)'" onmouseup="this.style.transform='translateY(0)'" onclick='handleClick(2)'>2</button>
+        <button style="height: 55px; width: 55px; border: none; border-radius: 15px; background: linear-gradient(145deg, #ffb3d9, #ff8fc4); color: white; font-size: 18px; font-weight: bold; cursor: pointer; box-shadow: 0 4px 0 #d966a8; transition: transform 0.1s;" onmousedown="this.style.transform='translateY(3px)'" onmouseup="this.style.transform='translateY(0)'" onclick='handleClick(3)'>3</button>
+        <button style="height: 55px; width: 55px; border: none; border-radius: 15px; background: linear-gradient(145deg, #ffb3d9, #ff8fc4); color: white; font-size: 18px; font-weight: bold; cursor: pointer; box-shadow: 0 4px 0 #d966a8; transition: transform 0.1s;" onmousedown="this.style.transform='translateY(3px)'" onmouseup="this.style.transform='translateY(0)'" onclick='handleClick(4)'>4</button>
+        <button style="height: 55px; width: 55px; border: none; border-radius: 15px; background: linear-gradient(145deg, #ffb3d9, #ff8fc4); color: white; font-size: 18px; font-weight: bold; cursor: pointer; box-shadow: 0 4px 0 #d966a8; transition: transform 0.1s;" onmousedown="this.style.transform='translateY(3px)'" onmouseup="this.style.transform='translateY(0)'" onclick='handleClick(5)'>5</button>
+        <button style="height: 55px; width: 55px; border: none; border-radius: 15px; background: linear-gradient(145deg, #ffb3d9, #ff8fc4); color: white; font-size: 18px; font-weight: bold; cursor: pointer; box-shadow: 0 4px 0 #d966a8; transition: transform 0.1s;" onmousedown="this.style.transform='translateY(3px)'" onmouseup="this.style.transform='translateY(0)'" onclick='handleClick(6)'>6</button>
+        <button style="height: 55px; width: 55px; border: none; border-radius: 15px; background: linear-gradient(145deg, #ffb3d9, #ff8fc4); color: white; font-size: 18px; font-weight: bold; cursor: pointer; box-shadow: 0 4px 0 #d966a8; transition: transform 0.1s;" onmousedown="this.style.transform='translateY(3px)'" onmouseup="this.style.transform='translateY(0)'" onclick='handleClick(7)'>7</button>
+        <button style="height: 55px; width: 55px; border: none; border-radius: 15px; background: linear-gradient(145deg, #ffb3d9, #ff8fc4); color: white; font-size: 18px; font-weight: bold; cursor: pointer; box-shadow: 0 4px 0 #d966a8; transition: transform 0.1s;" onmousedown="this.style.transform='translateY(3px)'" onmouseup="this.style.transform='translateY(0)'" onclick='handleClick(8)'>8</button>
+        <button style="height: 55px; width: 55px; border: none; border-radius: 15px; background: linear-gradient(145deg, #ffb3d9, #ff8fc4); color: white; font-size: 18px; font-weight: bold; cursor: pointer; box-shadow: 0 4px 0 #d966a8; transition: transform 0.1s;" onmousedown="this.style.transform='translateY(3px)'" onmouseup="this.style.transform='translateY(0)'" onclick='handleClick(9)'>9</button>
+        <button style="height: 55px; width: 55px; border: none; border-radius: 15px; background: linear-gradient(145deg, #ffb3d9, #ff8fc4); color: white; font-size: 18px; font-weight: bold; cursor: pointer; box-shadow: 0 4px 0 #d966a8; transition: transform 0.1s;" onmousedown="this.style.transform='translateY(3px)'" onmouseup="this.style.transform='translateY(0)'" onclick='handleClick(0)'>0</button>
+        <button style="height: 55px; width: 55px; border: none; border-radius: 15px; background: linear-gradient(145deg, #ffb3d9, #ff8fc4); color: white; font-size: 18px; font-weight: bold; cursor: pointer; box-shadow: 0 4px 0 #d966a8; transition: transform 0.1s;" onmousedown="this.style.transform='translateY(3px)'" onmouseup="this.style.transform='translateY(0)'" onclick='handleClick(".")'>.</button>
+
+        <button style="height: 55px; width: 55px; border: none; border-radius: 15px; background: linear-gradient(145deg, #b8a5f5, #9c7ee8); color: white; font-size: 18px; font-weight: bold; cursor: pointer; box-shadow: 0 4px 0 #7c5cc4; transition: transform 0.1s;" onmousedown="this.style.transform='translateY(3px)'" onmouseup="this.style.transform='translateY(0)'" onclick='handleClick("+")'>+</button>
+        <button style="height: 55px; width: 55px; border: none; border-radius: 15px; background: linear-gradient(145deg, #b8a5f5, #9c7ee8); color: white; font-size: 18px; font-weight: bold; cursor: pointer; box-shadow: 0 4px 0 #7c5cc4; transition: transform 0.1s;" onmousedown="this.style.transform='translateY(3px)'" onmouseup="this.style.transform='translateY(0)'" onclick='handleClick("-")'>-</button>
+        <button style="height: 55px; width: 55px; border: none; border-radius: 15px; background: linear-gradient(145deg, #b8a5f5, #9c7ee8); color: white; font-size: 18px; font-weight: bold; cursor: pointer; box-shadow: 0 4px 0 #7c5cc4; transition: transform 0.1s;" onmousedown="this.style.transform='translateY(3px)'" onmouseup="this.style.transform='translateY(0)'" onclick='handleClick("*")'>*</button>
+        <button style="height: 55px; width: 55px; border: none; border-radius: 15px; background: linear-gradient(145deg, #b8a5f5, #9c7ee8); color: white; font-size: 18px; font-weight: bold; cursor: pointer; box-shadow: 0 4px 0 #7c5cc4; transition: transform 0.1s;" onmousedown="this.style.transform='translateY(3px)'" onmouseup="this.style.transform='translateY(0)'" onclick='handleClick("/")'>/</button>
+
+        <button style="height: 55px; width: 55px; border: none; border-radius: 15px; background: linear-gradient(145deg, #8fe8b8, #5ecb8c); color: white; font-size: 18px; font-weight: bold; cursor: pointer; box-shadow: 0 4px 0 #3aa869; transition: transform 0.1s;" onmousedown="this.style.transform='translateY(3px)'" onmouseup="this.style.transform='translateY(0)'" onclick='handleClick("=")'>=</button>
+        <button style="height: 55px; width: 55px; border: none; border-radius: 15px; background: linear-gradient(145deg, #ffb3b3, #ff7a7a); color: white; font-size: 18px; font-weight: bold; cursor: pointer; box-shadow: 0 4px 0 #d95050; transition: transform 0.1s;" onmousedown="this.style.transform='translateY(3px)'" onmouseup="this.style.transform='translateY(0)'" onclick='handleClick("Clear")'>Clear</button>
+    </div>
+</div>
+
+<script>
+    let expression = "";
+
+    function handleClick(value) {
+        const display = document.querySelector(".result-display");
+
+        if (value === "Clear") {
+            expression = "";
+            display.innerHTML = "0";
+            return;
+        }
+
+        if (value === "=") {
+            try {
+                if (!/^[0-9+\-*/.\s]+$/.test(expression)) {
+                    throw new Error("Invalid input");
+                }
+                const result = Function('"use strict"; return (' + expression + ')')();
+                expression = String(result);
+                display.innerHTML = expression;
+            } catch (e) {
+                display.innerHTML = "Error";
+                expression = "";
+            }
+            return;
+        }
+
+        expression += value;
+        display.innerHTML = expression;
+    }
+</script>
+</body>
+</html>
